@@ -1,0 +1,63 @@
+# Gradle files
+.gradle/
+build/
+
+# Kotlin
+/build
+*.kotlin_module
+
+# Android Studio
+*.iml
+.idea/
+!.idea/codeStyles/
+!.idea/copyright/
+!.idea/vcs.xml
+!.idea/iconloader.xml
+*.ipr
+*.iws
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.idea/dictionaries
+.idea/libraries/
+.idea/caches/
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/modules.xml
+.idea/runConfigurations.xml
+.idea/inspectionProfiles/
+
+# Local configuration files
+local.properties
+
+# Log files
+*.log
+
+# Built artifacts
+*.apk
+*.aar
+*.ap_
+*.dex
+*.class
+
+# Android Profiler
+captures/
+
+# External native builds
+.externalNativeBuild/
+.cxx/
+
+# Keystores
+*.jks
+*.keystore
+!debug.keystore
+
+# Google Services
+google-services.json
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Project-specific
+.artifacts/
